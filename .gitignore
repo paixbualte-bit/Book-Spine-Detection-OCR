@@ -1,3 +1,7 @@
 venv/
 .streamlit/secrets.toml
 opencv/
+opencv/build/x64/vc16/bin/opencv_world4120d.pdb
+opencv/build/x64/vc16/bin/opencv_world4120d.dll
+opencv/build/x64/vc16/bin/opencv_world4120.dll
+opencv/build/java/x64/opencv_java4120.dll
