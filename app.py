@@ -24,7 +24,7 @@ def load_roboflow_model():
     # Load your credentials from Streamlit secrets
     # It's better to use secrets than to hardcode keys
     try:
-        rf = Roboflow(api_key=st.secrets["FfBEBwQuPOekfMmU599Q"])
+        rf = Roboflow(api_key=st.secrets["ROBOFLOW_API_KEY"])
         project = rf.workspace().project("libvision") # REPLACE with your model ID
         model = project.version("2").model # REPLACE with your version number
         return model
