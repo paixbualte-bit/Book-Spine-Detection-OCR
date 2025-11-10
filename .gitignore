@@ -1,54 +1,18 @@
-venv/
-.streamlit/secrets.toml
-opencv/
-opencv/build/x64/vc16/bin/opencv_world4120d.pdb
-opencv/build/x64/vc16/bin/opencv_world4120d.dll
-opencv/build/x64/vc16/bin/opencv_world4120.dll
-opencv/build/java/x64/opencv_java4120.dll
-
-# Virtual environment
+# Python virtual environment
+.venv/
 venv/
 
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# create/update .gitignore
-@"
 # Python cache
 __pycache__/
 *.pyc
 
-# Build artifacts
-build/
-dist/
-opencv/build/
-*.dll
-*.pdb
-*.lib
-*.exp
-*.exe
-*.so
-*.dylib
+# AI Models - We will handle this with Git LFS
+*.pt
+*.pth
 
-# Large data / archives (keep these elsewhere)
-*.zip
-*.7z
-*.tar
-*.tar.gz
-*.mp4
-*.mov
-
-# IDE/editor junk
+# VS Code settings
 .vscode/
-.idea/
-"@ | Out-File -Encoding utf8 .gitignore
 
-git add .gitignore
-git commit -m "Add .gitignore and remove large binaries from history"
-
-# push the rewritten branch
-git push --set-upstream origin main --force
+# Roboflow dataset
+# (Add the name of your dataset folder if it was downloaded here)
+book-spine-dataset-library-3/
